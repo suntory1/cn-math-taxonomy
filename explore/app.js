@@ -20,8 +20,8 @@
 
   var CC = window.CnmChildren;
   var Ed = window.CnmEdition;
-  var P = null;            // 沪教版落点表；人教版为 null，目录走原来的 topic.grade / semester / chapter
-  var hujiaoP = null;
+  var P = null;            // 所选教材的落点表；人教版为 null，目录走原来的 topic.grade / semester / chapter
+  var editionCache = {};
   var editionError = '';
   var topics = [];
   var deps = [];
@@ -223,7 +223,7 @@
     return text;
   }
 
-  /* 数学册次：沪教版时「年级册次」「章节」用映射落点，没有落点写「该版本暂未覆盖」，不显示人教册次 */
+  /* 数学册次：非人教版时「年级册次」「章节」用映射落点，没有落点写「该版本暂未覆盖」，不显示人教册次 */
   function volumeTextFor(topic) {
     if (!P) return gradeLabel(topic);
     var p = Ed.placementOf(P, topic.id);
@@ -233,13 +233,16 @@
   function wantEdition() { return subject === 'math' && CC ? CC.currentEdition('math') : 'renjiao'; }
   async function loadEdition() {
     editionError = '';
-    if (wantEdition() === 'hujiao') {
+    var version = wantEdition();
+    if (version !== 'renjiao') {
       try {
-        if (!hujiaoP) hujiaoP = await Ed.load({ base: '../', version: 'hujiao', subject: 'math', stage: 'primary' });
-        P = hujiaoP;
+        if (!editionCache[version]) editionCache[version] = await Ed.load({ base: '../', version: version, subject: 'math', stage: 'primary' });
+        if (version !== wantEdition()) return loadEdition();
+        P = editionCache[version];
       } catch (error) {
+        if (version !== wantEdition()) return loadEdition();
         P = null;
-        editionError = '沪教版册次文件加载失败，请刷新后重试（不会退回人教版册次）。';
+        editionError = Ed.versionName(version) + '册次文件加载失败，请刷新后重试（不会退回人教版册次）。';
       }
     } else P = null;
     var row = $('edition-row');
@@ -396,7 +399,7 @@
     return href + (href.indexOf('?') >= 0 ? '&' : '?') + 'subject=' + subject;
   }
 
-  /* 沪教版：年级筛选比较落点年级；有年级筛选时没有落点的点不出现；六年级和初中以上没有落点，列表为空 */
+  /* 教材映射：年级筛选比较落点年级；有年级筛选时没有落点的点不出现 */
   function passFilterEdition(topic) {
     var p = Ed.placementOf(P, topic.id);
     if (grade) {
@@ -444,7 +447,7 @@
     }, el('span', { class: 'nm', text: topic.name }), el('span', { class: 'meta', text: topic.domain }));
   }
 
-  /* 沪教版目录：册按落点年级、学期；册内按映射文件里的单元先后；没有落点的点在最底下单独一组 */
+  /* 教材映射目录：册按落点年级、学期；册内按映射文件里的单元先后；没有落点的点在最底下单独一组 */
   function renderListEdition() {
     recomputeAliasHits();
     var matched = topics.filter(passFilter);
@@ -457,8 +460,8 @@
     var draft = Ed.draftNote(P);
     var shown = 0;
     var gradeNumber = parseInt(grade, 10);
-    if (gradeNumber === 6) box.append(el('p', { class: 'muted', id: 'edition-note', text: Ed.PREP_NOTE, style: 'padding:12px' }));
-    else if (gradeNumber >= 7) box.append(el('p', { class: 'muted', id: 'edition-note', text: Ed.BEYOND_PRIMARY_NOTE, style: 'padding:12px' }));
+    if (gradeNumber === 6 && P.version === 'hujiao') box.append(el('p', { class: 'muted', id: 'edition-note', text: Ed.PREP_NOTE, style: 'padding:12px' }));
+    else if (gradeNumber >= 7) box.append(el('p', { class: 'muted', id: 'edition-note', text: Ed.beyondPrimaryNote(P), style: 'padding:12px' }));
     groups.volumes.forEach(function (volume) {
       var count = volume.units.reduce(function (sum, unit) { return sum + unit.ids.length; }, 0);
       shown += count;

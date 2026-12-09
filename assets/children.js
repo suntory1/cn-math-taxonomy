@@ -10,9 +10,9 @@
   var MAX_RECORDS = 40;
   var MAX_BACKUP_BYTES = 10 * 1024 * 1024;
   var GRADES = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级', '高一', '高二', '高三'];
-  var TEXTBOOKS = ['人教版', '北师大版', '苏教版', '沪教版', '外研版', '译林版', '其他'];
+  var TEXTBOOKS = ['人教版', '北师大版', '苏教版', '沪教版', '冀教版', '外研版', '译林版', '其他'];
   var EDITION_SUBJECTS = ['math'];
-  var EDITIONS = ['renjiao', 'hujiao'];
+  var EDITIONS = ['renjiao', 'hujiao', 'jijiao'];
   var GUEST_EDITION_KEY = 'cnmEdition.v1';
 
   function read(k, fallback) {
@@ -57,7 +57,7 @@
     if (sub !== 'math') return EDITIONS[0];
     var e = child && child.editions;
     if (isObject(e) && EDITIONS.indexOf(e[sub]) >= 0) return e[sub];
-    return child && child.textbook === '沪教版' ? 'hujiao' : EDITIONS[0];
+    return child && child.textbook === '沪教版' ? 'hujiao' : child && child.textbook === '冀教版' ? 'jijiao' : EDITIONS[0];
   }
   function guestEdition(subject) {
     var v = read(GUEST_EDITION_KEY, null);

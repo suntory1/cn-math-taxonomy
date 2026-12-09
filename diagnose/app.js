@@ -39,7 +39,7 @@
 
   const root = document.getElementById('root');
   let D = null;            // 数据：{topics, deps, stdById, graph, tree, uncovered}
-  const ED = { on: false, P: null }; // 数学册次：on 为沪教版时 P 是落点表；人教版不建落点表，走原来的 topic.chapter
+  const ED = { on: false, P: null }; // 数学册次：on 为非人教版时 P 是落点表；人教版不建落点表，走原来的 topic.chapter
   let session = null;      // 引擎会话
   let sessionMeta = null;  // {label, chapterKey?}
   let demo = null;         // 演示模式：{oracle}
@@ -371,28 +371,39 @@
     await syncEdition();
   }
 
-  /* ------------------------------------------------------------ 数学册次（沪教版映射层）
-   * 人教版：册次、章名都用 topic 自己的 chapter。沪教版：用 data/mappings/hujiao-math.json 的落点（只影响目标池与目录），
+  /* ------------------------------------------------------------ 数学册次（教材版本映射层）
+   * 人教版：册次、章名都用 topic 自己的 chapter。其他版本：用 data/mappings/ 下对应文件的落点（只影响目标池与目录），
    * 没有落点的点写「该版本暂未覆盖」，不退回人教版的册次。先修回溯不看版本，仍走 dependencies.json 的边。 */
   function PL() { return ED.on ? ED.P : null; }
   function chapterOf(t) { return PL() && !t.external ? Ed.chapterText(PL(), t) : t.chapter; }
   async function syncEdition() {
     const want = subject === 'math' ? CC.currentEdition('math') : 'renjiao';
-    if (want === 'hujiao' && !ED.P) {
-      try { ED.P = await Ed.load({ base: '../', version: 'hujiao', subject: 'math', stage: 'primary' }); }
-      catch (e) { throw new Error('沪教版册次文件加载失败，请刷新重试（不会退回人教版册次）：' + (e && e.message || e)); }
+    if (want !== 'renjiao' && (!ED.P || ED.P.version !== want)) {
+      try {
+        const P = await Ed.load({ base: '../', version: want, subject: 'math', stage: 'primary' });
+        if (want !== CC.currentEdition('math')) return syncEdition();
+        ED.P = P;
+      }
+      catch (e) {
+        if (want !== CC.currentEdition('math')) return syncEdition();
+        ED.P = null;
+        throw new Error(Ed.versionName(want) + '册次文件加载失败，请刷新重试（不会退回人教版册次）：' + (e && e.message || e));
+      }
     }
-    ED.on = want === 'hujiao';
+    ED.on = want !== 'renjiao';
     if (D) { D.tree = buildTree(D.topics); D.uncovered = buildUncovered(D.topics); }
   }
-  /* 档案里换了孩子或在本页换了册次后重算，失败时回到人教版并提示 */
+  /* 加载失败时保留教材选择，隐藏目标池，允许重试或明确改选版本。 */
+  function renderEditionFailure(e) {
+    D.tree = {}; D.uncovered = [];
+    show(h('div', null,
+      h('div', { class: 'card' }, h('h2', { class: 'err', text: '教材册次加载失败' }),
+        h('p', { text: String(e.message || e) }),
+        h('button', { onclick: function () { reloadEdition(function () { renderStart(); }); } }, '重试')),
+      editionCard()));
+  }
   function reloadEdition(then) {
-    syncEdition().then(then, function (e) {
-      CC.setEdition('math', 'renjiao');
-      ED.on = false;
-      D.tree = buildTree(D.topics); D.uncovered = [];
-      renderStart(String(e.message || e));
-    });
+    syncEdition().then(then, renderEditionFailure);
   }
   function switchEdition(v) {
     if (!CC.setEdition('math', v)) { renderStart('浏览器不允许保存数据，没有切换成功。'); return; }
@@ -407,14 +418,14 @@
     return PL() ? Ed.filterByProgress(D.graph, PL(), ids, progress, curGrade) : E.filterByProgress(D.graph, ids, progress, curGrade);
   }
   function chapSummary() { return E.chapterSummary(D.graph, session, PL() ? Ed.chapterView(PL()) : undefined); }
-  /* 整年级 / 整册目标池：沪教版只认小学一至五年级，六年级与初中以上走空态并说明原因 */
+  /* 整年级 / 整册目标池：按各版本小学映射取值，超出范围走空态并说明原因 */
   function scopeTargets(scope) {
     const P = PL();
     if (!P) return E.gradeTargets(D.graph, scope, subject);
     if (Ed.isPrimaryScope(scope)) return Ed.gradeTargets(D.graph, P, scope, subject);
-    return { ids: [], volumes: [], label: scope, empty: true, reason: Ed.BEYOND_PRIMARY_NOTE };
+    return { ids: [], volumes: [], label: scope, empty: true, reason: Ed.beyondPrimaryNote(P) };
   }
-  function scopeLabel(g) { return PL() ? '沪教版 ' + g.label : g.label; }
+  function scopeLabel(g) { return PL() ? Ed.versionName(PL().version) + ' ' + g.label : g.label; }
 
   function buildTree(topics) {
     const vols = {};
@@ -841,8 +852,8 @@
   function editionCard() {
     if (subject !== 'math' || demo) return null;
     const cur = CC.current();
-    const NAMES = { renjiao: '人教版', hujiao: '沪教版' };
-    const now = ED.on ? 'hujiao' : 'renjiao';
+    const NAMES = { renjiao: '人教版', hujiao: '沪教版', jijiao: '冀教版' };
+    const now = CC.currentEdition('math');
     return h('div', { class: 'card', id: 'edition-card' },
       h('h2', { text: '数学册次' }),
       h('p', { class: 'muted' }, '整年级、整册诊断和下面的册章列表按哪套教材的册次来分。先修回溯不受影响：答错时仍沿知识点的先修关系往前找，不看册次。'),
@@ -856,7 +867,9 @@
       h('p', { class: 'muted small', id: 'edition-hint' },
         (now === 'hujiao'
           ? '沪教版目前只收录小学一至五年级（' + Ed.draftNote(ED.P) + '）；还没有对照的知识点放在册章列表最底下的「' + Ed.UNCOVERED + '」，仍可以单个选为目标。六年级是初中预备年级，这一期没有册次。'
-          : '人教版：按人教版的册次（六三制）。') +
+          : now === 'jijiao'
+            ? '冀教版小学一至六年级：册次依据为草稿；四下、五下、六下仍为旧版（2013审定），未对应的知识点列为「该版本暂未覆盖」。'
+            : '人教版：按人教版的册次（六三制）。') +
         (cur ? '已保存在「' + cur.name + '」的档案里。' : '没有选孩子时，只记在这台浏览器里。')));
   }
 
@@ -1014,7 +1027,7 @@
                   window.scrollTo(0, 0);
                   return;
                 }
-                startSession(f.ids, (PL() ? '沪教版 ' : '') + ch.volume + ' ' + ch.label + '（整章）' + progressNote(prog.v, f.deferred.length));
+                startSession(f.ids, (PL() ? Ed.versionName(PL().version) + ' ' : '') + ch.volume + ' ' + ch.label + '（整章）' + progressNote(prog.v, f.deferred.length));
               }
             }, '以整章为目标')),
           c.rows.map(function (x) {
@@ -1035,7 +1048,7 @@
         shown += rows.length;
         box.append(h('details', { class: 'vol', id: 'uncovered-group', open: !!q },
           h('summary', null, Ed.UNCOVERED + '（' + rows.length + ' 个知识点）'),
-          h('p', { class: 'muted small', text: '这些知识点在沪教版册次里还没有对照，不属于任何一册；描述、先修和题库照常，可以单个选为目标。' }),
+          h('p', { class: 'muted small', text: '这些知识点在所选教材册次里还没有对照，不属于任何一册；描述、先修和题库照常，可以单个选为目标。' }),
           rows.map(function (t) {
             return h('div', { class: 'topic-row', title: t.description },
               h('span', { class: 'nm', text: t.name }),
@@ -2002,7 +2015,7 @@
       });
       if (!hit.length) throw new Error('URL 参数 chapter 没有匹配的章节：' + c + '（格式如 “七上 第一章”）');
       const ok = gate(hit[0].topics.map(function (x) { return x.t.id; }), childGradeNum(), c.trim());
-      return { ids: ok.ids, label: (PL() ? '沪教版 ' : '') + hit[0].volume + ' ' + hit[0].label + '（整章）' + ok.note };
+      return { ids: ok.ids, label: (PL() ? Ed.versionName(PL().version) + ' ' : '') + hit[0].volume + ' ' + hit[0].label + '（整章）' + ok.note };
     }
     const grade = (params.get('grade') || '').trim();
     const volume = (params.get('volume') || '').trim();
@@ -2051,6 +2064,7 @@
     subject = detectSubject();
     applySubjectChrome();
     try { await loadData(); } catch (e) {
+      if (D) { renderEditionFailure(e); return; }
       clearRoot();
       root.append(h('div', { class: 'card' }, h('h2', { class: 'err', text: '数据加载失败' }),
         h('p', null, String(e.message || e)),

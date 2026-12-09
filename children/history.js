@@ -8,7 +8,7 @@
   var SUBJECTS = [['', '全部'], ['math', '数学'], ['chinese', '语文'], ['science', '科学'], ['morality', '道德与法治'], ['history', '历史'], ['geography', '地理'], ['biology', '生物'], ['chemistry', '化学'], ['english', '英语'], ['physics', '物理'], ['politics', '思想政治']];
   var SUBJECT_NAME = { math: '数学', chinese: '语文', science: '科学', morality: '道德与法治', history: '历史', geography: '地理', biology: '生物', chemistry: '化学', english: '英语', physics: '物理', politics: '思想政治' };
   var topics = null;
-  var hujiaoP = null;
+  var editionMaps = {};
   var childId = null;
   var subjectSel = '';
 
@@ -33,28 +33,32 @@
     return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
   function nameOf(id) { return topics && topics[id] ? topics[id].name : id; }
-  /* 数学册次：当前孩子（没有孩子时看本机键）的数学册次为沪教版时，数学点的章节用映射落点，
+  /* 数学册次：当前孩子（没有孩子时看本机键）的数学册次为非人教版时，数学点的章节用映射落点，
    * 没有落点写「该版本暂未覆盖」，不显示人教 chapter；其它学科照旧。 */
-  function wantHujiao(id) {
-    if (subjectOfId(id) !== 'math') return false;
+  function mappedEdition(id) {
+    if (subjectOfId(id) !== 'math') return '';
     var c = childId ? CC.get(childId) : null;
-    return (c ? CC.editionOf(c, 'math') : CC.guestEdition('math')) === 'hujiao';
+    var v = c ? CC.editionOf(c, 'math') : CC.guestEdition('math');
+    return v === 'renjiao' ? '' : v;
   }
   function chapterOf(id) {
     if (!topics || !topics[id]) return '';
-    if (wantHujiao(id)) return hujiaoP ? Ed.chapterText(hujiaoP, topics[id]) : '沪教版册次加载失败';
+    var v = mappedEdition(id);
+    if (v) return editionMaps[v] ? Ed.chapterText(editionMaps[v], topics[id]) : Ed.versionName(v) + '册次加载失败';
     return topics[id].chapter ? topics[id].chapter : '';
   }
   function chapterGroupOf(id) {
-    if (wantHujiao(id) && hujiaoP && topics && topics[id]) {
-      var p = Ed.placementOf(hujiaoP, id);
+    var P = editionMaps[mappedEdition(id)];
+    if (P && topics && topics[id]) {
+      var p = Ed.placementOf(P, id);
       return p ? p.volume + ' ' + p.unit : Ed.UNCOVERED;
     }
     return chapterOf(id);
   }
   function gradeKeyOf(id) {
-    if (wantHujiao(id) && hujiaoP) {
-      var p = Ed.placementOf(hujiaoP, id);
+    var P = editionMaps[mappedEdition(id)];
+    if (P) {
+      var p = Ed.placementOf(P, id);
       return p ? p.grade : 99;
     }
     return (topics && topics[id] && topics[id].grade) || 99;
@@ -324,9 +328,14 @@
       topics = {};
       rows.forEach(function (t) { topics[t.id] = t; });
     }).then(function () {
-      var needHujiao = kids.some(function (c) { return CC.editionOf(c, 'math') === 'hujiao'; });
-      if (!needHujiao) return;
-      return Ed.load({ base: '../', version: 'hujiao', subject: 'math', stage: 'primary' }).then(function (P) { hujiaoP = P; }, function () { hujiaoP = null; });
+      var versions = [];
+      kids.forEach(function (c) {
+        var v = CC.editionOf(c, 'math');
+        if (v !== 'renjiao' && versions.indexOf(v) < 0) versions.push(v);
+      });
+      return Promise.all(versions.map(function (v) {
+        return Ed.load({ base: '../', version: v, subject: 'math', stage: 'primary' }).then(function (P) { editionMaps[v] = P; }, function () { editionMaps[v] = null; });
+      }));
     }).catch(function () { topics = null; }).then(render);
   }
   init();

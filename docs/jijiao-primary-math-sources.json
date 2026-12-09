@@ -1,0 +1,802 @@
+{
+  "checked_at": "2026-12-09",
+  "catalog_version_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+  "catalog_version": 493379552,
+  "catalog_parts": [
+    "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json",
+    "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json",
+    "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_102.json",
+    "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_103.json"
+  ],
+  "mapping_level": "directory_concept_draft",
+  "notes": [
+    "本记录引用当前资源索引的目录图，未使用2023年的旧详情JSON作为新版依据。",
+    "四上原preview.Slide6指向旧转码目录；已核当前封面/目录第一页同一转码目录下的第6图。",
+    "仅记录目录事实和对应关系，不发布教材扫描页、全文或出版社习题。"
+  ],
+  "books": [
+    {
+      "key": "g1t1",
+      "grade": 1,
+      "term": 1,
+      "id": "dc10c400-3f13-4856-867d-87659e985049",
+      "title": "（根据2022年版课程标准修订）义务教育教科书•数学一年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=dc10c400-3f13-4856-867d-87659e985049&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-21T10:11:19.796+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc10c400-3f13-4856-867d-87659e985049.t/zh-CN/1787023009940/transcode/image/5.jpg",
+          "sha256": "b8f135c7ed3f67ef5010f0bd84f3c4a6634d059be7317688fec9f5a9a1667d31"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc10c400-3f13-4856-867d-87659e985049.t/zh-CN/1787023009940/transcode/image/6.jpg",
+          "sha256": "873310d0cdd39c5275ce9752379b354461049b7d36e138745a3518e5affd96ff"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "一 熟悉的数与加减法",
+          "page": 12
+        },
+        {
+          "unit": "一 熟悉的数与加减法",
+          "page": 30,
+          "chapter": "2.10以内的加减"
+        },
+        {
+          "unit": "一 熟悉的数与加减法",
+          "page": 40,
+          "chapter": "3.0的认识和加减"
+        },
+        {
+          "unit": "二 认识图形（一）",
+          "page": 56
+        },
+        {
+          "unit": "三 认识11~20",
+          "page": 62,
+          "chapter": "1.数的认识"
+        },
+        {
+          "unit": "三 认识11~20",
+          "page": 69,
+          "chapter": "2.10加几和相应的减法"
+        },
+        {
+          "unit": "四 20以内的加法",
+          "page": 74
+        },
+        {
+          "unit": "六 期末复习",
+          "page": 92,
+          "chapter": "1.回顾整理"
+        }
+      ]
+    },
+    {
+      "key": "g1t2",
+      "grade": 1,
+      "term": 2,
+      "id": "d81f9c58-1e8e-47db-87e5-6ebff77e18e2",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学一年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d81f9c58-1e8e-47db-87e5-6ebff77e18e2&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-29T11:44:20.621+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d81f9c58-1e8e-47db-87e5-6ebff77e18e2.t/zh-CN/1772437336214/transcode/image/4.jpg",
+          "sha256": "fa5ce8190c3cf26c88878e16daabe0ae0c073188398ccc636833405a91af6591"
+        },
+        {
+          "slide": 5,
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d81f9c58-1e8e-47db-87e5-6ebff77e18e2.t/zh-CN/1772437336214/transcode/image/5.jpg",
+          "sha256": "4abddf811ad923ca45914bca8c7d502ff4aa3ea0ca7d0a31bd1d25350b632db2"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "快乐学习场景",
+          "page": 2,
+          "chapter": "我们的教室"
+        },
+        {
+          "unit": "一 20以内的减法",
+          "page": 10
+        },
+        {
+          "unit": "二 分类（一）",
+          "page": 27
+        },
+        {
+          "unit": "三 100以内的数与加减法",
+          "page": 32,
+          "chapter": "1.100以内的数"
+        },
+        {
+          "unit": "三 100以内的数与加减法",
+          "page": 46,
+          "chapter": "2.两位数加减整十数"
+        },
+        {
+          "unit": "三 100以内的数与加减法",
+          "page": 57,
+          "chapter": "4.两位数减一位数"
+        },
+        {
+          "unit": "四 两位数加减",
+          "page": 66,
+          "chapter": "1.两位数加两位数"
+        },
+        {
+          "unit": "四 两位数加减",
+          "page": 72,
+          "chapter": "2.两位数减两位数"
+        },
+        {
+          "unit": "六 期末复习",
+          "page": 87,
+          "chapter": "1.回顾整理"
+        }
+      ]
+    },
+    {
+      "key": "g2t1",
+      "grade": 2,
+      "term": 1,
+      "id": "8f7a0e3f-eca0-445a-a5db-7b4981d5acd4",
+      "title": "（根据2022年版课程标准修订）义务教育教科书•数学二年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f7a0e3f-eca0-445a-a5db-7b4981d5acd4&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-29T16:08:34.301+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f7a0e3f-eca0-445a-a5db-7b4981d5acd4.t/zh-CN/1787023010483/transcode/image/5.jpg",
+          "sha256": "a575e875de61808a18430e9ea0031c5ef072fd370488a1582d48ef81631675a2"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f7a0e3f-eca0-445a-a5db-7b4981d5acd4.t/zh-CN/1787023010483/transcode/image/6.jpg",
+          "sha256": "58f2ab6a94b76ef9f0138d9022360ca42a16b5ea9c9aea807aa040a43fb1ec84"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "快乐购物",
+          "page": 4,
+          "chapter": "商品标价"
+        },
+        {
+          "unit": "快乐购物",
+          "page": 6,
+          "chapter": "模拟购物"
+        },
+        {
+          "unit": "一 问题与运算（一）",
+          "page": 10
+        },
+        {
+          "unit": "二 乘法和除法",
+          "page": 20,
+          "chapter": "1.认识乘法"
+        },
+        {
+          "unit": "二 乘法和除法",
+          "page": 24,
+          "chapter": "2.认识除法"
+        },
+        {
+          "unit": "三 乘法口诀",
+          "page": 33,
+          "chapter": "1.2~5的乘法口诀"
+        },
+        {
+          "unit": "三 乘法口诀",
+          "page": 39,
+          "chapter": "2.6~9的乘法口诀"
+        },
+        {
+          "unit": "四 认识图形（二）",
+          "page": 50
+        },
+        {
+          "unit": "四 认识图形（二）",
+          "page": 58,
+          "chapter": "七巧板拼图"
+        },
+        {
+          "unit": "五 用乘法口诀求商",
+          "page": 60,
+          "chapter": "1.用2~5的乘法口诀求商"
+        },
+        {
+          "unit": "五 用乘法口诀求商",
+          "page": 64,
+          "chapter": "2.用6~9的乘法口诀求商"
+        },
+        {
+          "unit": "七 期末复习",
+          "page": 82,
+          "chapter": "1.回顾整理"
+        }
+      ]
+    },
+    {
+      "key": "g2t2",
+      "grade": 2,
+      "term": 2,
+      "id": "b177c707-3c24-4190-866a-1259209a28d1",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学二年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b177c707-3c24-4190-866a-1259209a28d1&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-29T16:13:54.892+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b177c707-3c24-4190-866a-1259209a28d1.t/zh-CN/1772437336945/transcode/image/4.jpg",
+          "sha256": "b52c0edb83c6444990a8577c5076a8f03ef33ce3aaaf14b327c7375059ba050c"
+        },
+        {
+          "slide": 5,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b177c707-3c24-4190-866a-1259209a28d1.t/zh-CN/1772437336945/transcode/image/5.jpg",
+          "sha256": "63964852698f3be5f088dda89336542d8e49aedddf0deef5133e5ec8d2000e42"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "时间在哪里",
+          "page": 2,
+          "chapter": "认识钟表"
+        },
+        {
+          "unit": "时间在哪里",
+          "page": 5,
+          "chapter": "生活中的时间"
+        },
+        {
+          "unit": "一 有余数的除法",
+          "page": 12
+        },
+        {
+          "unit": "二 测量（一）",
+          "page": 23
+        },
+        {
+          "unit": "二 测量（一）",
+          "page": 30,
+          "chapter": "身体上的“尺子”"
+        },
+        {
+          "unit": "三 生活中的大数",
+          "page": 33,
+          "chapter": "1.1000以内的数"
+        },
+        {
+          "unit": "三 生活中的大数",
+          "page": 44,
+          "chapter": "2.10000以内的数"
+        },
+        {
+          "unit": "三 生活中的大数",
+          "page": 50,
+          "chapter": "3.口算加减"
+        },
+        {
+          "unit": "四 分类（二）",
+          "page": 58
+        },
+        {
+          "unit": "五 三位数加减",
+          "page": 64,
+          "chapter": "1.加法和减法"
+        },
+        {
+          "unit": "五 三位数加减",
+          "page": 72,
+          "chapter": "2.加减法验算"
+        }
+      ]
+    },
+    {
+      "key": "g3t1",
+      "grade": 3,
+      "term": 1,
+      "id": "b74494d2-c132-4897-a9a1-bb6a4c04e664",
+      "title": "（根据2022年版课程标准修订）义务教育教科书•数学三年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b74494d2-c132-4897-a9a1-bb6a4c04e664&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-29T11:47:49.558+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b74494d2-c132-4897-a9a1-bb6a4c04e664.t/zh-CN/1787023011363/transcode/image/5.jpg",
+          "sha256": "a3744d47a45f5c2f0fc6093a6b8b5bfe56115910ab336d95edc9e1fb71887d45"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b74494d2-c132-4897-a9a1-bb6a4c04e664.t/zh-CN/1787023011363/transcode/image/6.jpg",
+          "sha256": "3f9c909fa11c33fcd6c6d2b3242244928cb77ff4d9e7bc655e8171d9a04772e4"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "称量物体",
+          "page": 4,
+          "chapter": "称量物品"
+        },
+        {
+          "unit": "称量物体",
+          "page": 6,
+          "chapter": "计量较重物体"
+        },
+        {
+          "unit": "一 倍的认识",
+          "page": 12
+        },
+        {
+          "unit": "二 多位数乘一位数",
+          "page": 18,
+          "chapter": "1.口算乘法"
+        },
+        {
+          "unit": "二 多位数乘一位数",
+          "page": 22,
+          "chapter": "2.笔算乘法"
+        },
+        {
+          "unit": "二 多位数乘一位数",
+          "page": 34,
+          "chapter": "3.估算"
+        },
+        {
+          "unit": "三 线和角",
+          "page": 43,
+          "chapter": "1.点和线"
+        },
+        {
+          "unit": "三 线和角",
+          "page": 49,
+          "chapter": "2.角和角的度量"
+        },
+        {
+          "unit": "三 线和角",
+          "page": 60,
+          "chapter": "3.两条直线的关系"
+        },
+        {
+          "unit": "四 多位数除以一位数",
+          "page": 73,
+          "chapter": "1.口算除法"
+        },
+        {
+          "unit": "四 多位数除以一位数",
+          "page": 77,
+          "chapter": "2.笔算除法"
+        }
+      ]
+    },
+    {
+      "key": "g3t2",
+      "grade": 3,
+      "term": 2,
+      "id": "1a7e201b-1ba9-43f2-9289-4126ccd818c3",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学三年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1a7e201b-1ba9-43f2-9289-4126ccd818c3&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-29T16:03:53.832+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a7e201b-1ba9-43f2-9289-4126ccd818c3.t/zh-CN/1772437337656/transcode/image/4.jpg",
+          "sha256": "018c2f354cec81e61166a8104d6b4cf45cdb9d4ed7c72218678abf24c588dfae"
+        },
+        {
+          "slide": 5,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a7e201b-1ba9-43f2-9289-4126ccd818c3.t/zh-CN/1772437337656/transcode/image/5.jpg",
+          "sha256": "7e032d4094616e8638a7e7f3ea1cc4088ab77e7e1ec0a788cefe681fa1523f7b"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "年、月、日的奥秘",
+          "page": 2,
+          "chapter": "24时记时法"
+        },
+        {
+          "unit": "年、月、日的奥秘",
+          "page": 6,
+          "chapter": "年、月、日"
+        },
+        {
+          "unit": "一 问题与运算（二）",
+          "page": 14
+        },
+        {
+          "unit": "二 观察物体",
+          "page": 31
+        },
+        {
+          "unit": "三 多位数乘法",
+          "page": 39,
+          "chapter": "1.两位数乘两位数"
+        },
+        {
+          "unit": "三 多位数乘法",
+          "page": 47,
+          "chapter": "2.三位数乘两位数"
+        },
+        {
+          "unit": "四 测量（二）",
+          "page": 54,
+          "chapter": "1.分米和毫米"
+        },
+        {
+          "unit": "四 测量（二）",
+          "page": 58,
+          "chapter": "2.千米"
+        },
+        {
+          "unit": "五 数据收集和整理",
+          "page": 64
+        },
+        {
+          "unit": "六 生活中的小数",
+          "page": 75,
+          "chapter": "1.元、角、分与小数"
+        },
+        {
+          "unit": "六 生活中的小数",
+          "page": 79,
+          "chapter": "2.小数加减"
+        },
+        {
+          "unit": "七 图形的运动（一）",
+          "page": 88
+        },
+        {
+          "unit": "七 图形的运动（一）",
+          "page": 97,
+          "chapter": "大自然的对称美"
+        }
+      ]
+    },
+    {
+      "key": "g4t1",
+      "grade": 4,
+      "term": 1,
+      "id": "cec9d1c2-f4d0-4f73-a971-66f03259f894",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学四年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cec9d1c2-f4d0-4f73-a971-66f03259f894&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-08-21T13:57:31.784+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cec9d1c2-f4d0-4f73-a971-66f03259f894.t/zh-CN/1787023625884/transcode/image/5.jpg",
+          "sha256": "03bfa89ae9874246b64506cacf697c99dc02b8b8d6351fd8a9bd16c22840b915"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cec9d1c2-f4d0-4f73-a971-66f03259f894.t/zh-CN/1787023625884/transcode/image/6.jpg",
+          "sha256": "66835c9e15a119cc29a686f57d3b8c97f0f648b51bc765c88e50e5431f1692f1"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "一 除数是两位数的除法",
+          "page": 15,
+          "chapter": "2.笔算除法"
+        },
+        {
+          "unit": "一 除数是两位数的除法",
+          "page": 31,
+          "chapter": "3.商不变的规律"
+        },
+        {
+          "unit": "二 多边形的认识",
+          "page": 44,
+          "chapter": "1.三角形"
+        },
+        {
+          "unit": "二 多边形的认识",
+          "page": 54,
+          "chapter": "2.四边形"
+        },
+        {
+          "unit": "二 多边形的认识",
+          "page": 62,
+          "chapter": "3.图形关系"
+        },
+        {
+          "unit": "三 认识更大的数",
+          "page": 69,
+          "chapter": "1.亿以内的数"
+        },
+        {
+          "unit": "三 认识更大的数",
+          "page": 87,
+          "chapter": "编学号"
+        },
+        {
+          "unit": "四 周长",
+          "page": 89
+        },
+        {
+          "unit": "五 平均数",
+          "page": 96
+        }
+      ],
+      "preview_correction": "目录第二页原索引指向旧资源目录；改用与本书当前封面及目录第一页相同的转码目录。"
+    },
+    {
+      "key": "g4t2",
+      "grade": 4,
+      "term": 2,
+      "id": "3e5626c3-d58f-4d72-a289-58d503ee8f15",
+      "title": "义务教育教科书·数学四年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3e5626c3-d58f-4d72-a289-58d503ee8f15&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-04T10:12:46.647+0800",
+      "revised_2022": false,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3e5626c3-d58f-4d72-a289-58d503ee8f15.t/zh-CN/1737863412259/transcode/image/4.jpg",
+          "sha256": "98a706c19b020f34ff9716ef9267eb61eb73331d754c516aa2b2876e623b2e2a"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "二 用字母表示数",
+          "page": 6
+        },
+        {
+          "unit": "五 分数的意义和性质",
+          "page": 46
+        },
+        {
+          "unit": "六 小数的认识",
+          "page": 68
+        },
+        {
+          "unit": "七 复式条形统计图",
+          "page": 80
+        },
+        {
+          "unit": "八 小数加法和减法",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "key": "g5t1",
+      "grade": 5,
+      "term": 1,
+      "id": "359bf8fb-c7fe-425f-a070-c5b6def6e5d8",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学五年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=359bf8fb-c7fe-425f-a070-c5b6def6e5d8&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-08-21T13:57:32.440+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/359bf8fb-c7fe-425f-a070-c5b6def6e5d8.t/zh-CN/1787023627111/transcode/image/5.jpg",
+          "sha256": "855463ad0e607e3ee099683153d7bab784cab4eb5627448e13e4a2506b1545f9"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/359bf8fb-c7fe-425f-a070-c5b6def6e5d8.t/zh-CN/1787023627111/transcode/image/6.jpg",
+          "sha256": "e2a5d1d97dc50eaa3ce0f4140adc8d16ed449723b36cb662e821599b48bcd728"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "一 小数的认识与加减法",
+          "page": 10,
+          "chapter": "1.小数的意义"
+        },
+        {
+          "unit": "一 小数的认识与加减法",
+          "page": 23,
+          "chapter": "2.小数的近似数"
+        },
+        {
+          "unit": "二 图形的运动（二）",
+          "page": 34
+        },
+        {
+          "unit": "三 小数乘法和除法",
+          "page": 48,
+          "chapter": "1.小数点位置变化"
+        },
+        {
+          "unit": "三 小数乘法和除法",
+          "page": 52,
+          "chapter": "2.小数乘法"
+        },
+        {
+          "unit": "三 小数乘法和除法",
+          "page": 58,
+          "chapter": "3.小数除法"
+        },
+        {
+          "unit": "四 随机现象发生的可能性",
+          "page": 72
+        },
+        {
+          "unit": "五 小数应用问题",
+          "page": 80
+        },
+        {
+          "unit": "六 多边形的面积",
+          "page": 92,
+          "chapter": "1.借助方格算面积"
+        },
+        {
+          "unit": "六 多边形的面积",
+          "page": 96,
+          "chapter": "2.多边形的面积"
+        },
+        {
+          "unit": "六 多边形的面积",
+          "page": 105,
+          "chapter": "3.组合图形面积"
+        }
+      ]
+    },
+    {
+      "key": "g5t2",
+      "grade": 5,
+      "term": 2,
+      "id": "b1debf81-3263-4320-837e-b11cec5b0c3d",
+      "title": "义务教育教科书·数学五年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b1debf81-3263-4320-837e-b11cec5b0c3d&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-03-02T16:50:24.619+0800",
+      "revised_2022": false,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b1debf81-3263-4320-837e-b11cec5b0c3d.t/zh-CN/1772437338441/transcode/image/4.jpg",
+          "sha256": "f73c776015fd292f9e28c8f62814f1950f795a14d62ca8618a1df5c39bf0a5ea"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "二 异分母分数加减法",
+          "page": 13
+        },
+        {
+          "unit": "三 长方体和正方体",
+          "page": 34
+        },
+        {
+          "unit": "四 分数乘法",
+          "page": 44
+        },
+        {
+          "unit": "五 长方体和正方体的体积",
+          "page": 56
+        },
+        {
+          "unit": "六 分数除法",
+          "page": 72
+        },
+        {
+          "unit": "七 折线统计图",
+          "page": 82
+        }
+      ]
+    },
+    {
+      "key": "g6t1",
+      "grade": 6,
+      "term": 1,
+      "id": "3ee210a5-1077-4208-bd6f-677536597f27",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·数学六年级上册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3ee210a5-1077-4208-bd6f-677536597f27&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-08-21T13:57:33.073+0800",
+      "revised_2022": true,
+      "toc_pages": [
+        {
+          "slide": 5,
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ee210a5-1077-4208-bd6f-677536597f27.t/zh-CN/1787023627508/transcode/image/5.jpg",
+          "sha256": "d9f4ee9179dbd8145ca1b1636d3cd634c8cd36411182f326a9dc01e70f6ecc21"
+        },
+        {
+          "slide": 6,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ee210a5-1077-4208-bd6f-677536597f27.t/zh-CN/1787023627508/transcode/image/6.jpg",
+          "sha256": "68199f295b892e984e6de53fc3921d4497803566c9b05e881840e20b19cae89e"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "节约水资源",
+          "page": 2,
+          "chapter": "水是生命之源"
+        },
+        {
+          "unit": "二 分数乘法和除法",
+          "page": 30,
+          "chapter": "2.倒数"
+        },
+        {
+          "unit": "三 用数对表示位置",
+          "page": 40
+        },
+        {
+          "unit": "五 比和比例",
+          "page": 54,
+          "chapter": "1.比和比的应用"
+        },
+        {
+          "unit": "五 比和比例",
+          "page": 62,
+          "chapter": "2.比例和正比例"
+        },
+        {
+          "unit": "六 圆",
+          "page": 78,
+          "chapter": "1.圆和扇形"
+        },
+        {
+          "unit": "六 圆",
+          "page": 85,
+          "chapter": "2.圆的周长"
+        },
+        {
+          "unit": "六 圆",
+          "page": 90,
+          "chapter": "3.圆的面积"
+        },
+        {
+          "unit": "七 百分数",
+          "page": 100,
+          "chapter": "1.百分数与数据统计"
+        },
+        {
+          "unit": "七 百分数",
+          "page": 106,
+          "chapter": "2.百分数与扇形统计图"
+        }
+      ]
+    },
+    {
+      "key": "g6t2",
+      "grade": 6,
+      "term": 2,
+      "id": "eeffa796-f99c-4223-89c4-0e07eba4be60",
+      "title": "义务教育教科书·数学六年级下册",
+      "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=eeffa796-f99c-4223-89c4-0e07eba4be60&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "updated": "2026-09-04T10:12:47.347+0800",
+      "revised_2022": false,
+      "toc_pages": [
+        {
+          "slide": 4,
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/eeffa796-f99c-4223-89c4-0e07eba4be60.t/zh-CN/1737863414041/transcode/image/4.jpg",
+          "sha256": "11ca9472f4f408fc74186f4ec80fcec29d72bcb818a4869231a7105589be198d"
+        }
+      ],
+      "matched_directory_items": [
+        {
+          "unit": "一 生活中的负数",
+          "page": 1
+        },
+        {
+          "unit": "二 位置",
+          "page": 14
+        },
+        {
+          "unit": "三 正比例 反比例",
+          "page": 18
+        },
+        {
+          "unit": "四 圆柱和圆锥",
+          "page": 27
+        }
+      ]
+    }
+  ]
+}

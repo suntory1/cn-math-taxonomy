@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+dist
+screenshots
+tests
+.env
+.env.*
+*.log
+.wrangler
+.cf-token-workers

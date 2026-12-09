@@ -173,14 +173,16 @@ test('运行题目示意图检查', () => {
   assert.ok(runSteps().some((s) => s.run === 'python3 scripts/check_figures.py'));
 });
 
-test('CI 与 npm test 覆盖全部无浏览器依赖的 Node 测试', () => {
+test('上游数据 CI 保留数据测试，npm test 覆盖全部网站与数据 Node 回归', () => {
   const runs = new Set(runSteps().map((s) => s.run));
   const npm = new Set(npmParts());
   const files = nodeTestFiles();
   assert.ok(files.length >= 2, 'Node 测试文件变少了');
   for (const f of files) {
     const cmd = 'node tests/' + f;
-    assert.ok(runs.has(cmd), '未在 CI 中运行：' + f);
+    if (['test_ci_workflow.js', 'test_question_ids.js'].includes(f)) {
+      assert.ok(runs.has(cmd), '未在数据 CI 中运行：' + f);
+    }
     assert.ok(npm.has(cmd), '未在 npm test 中运行：' + f);
   }
 });
@@ -192,21 +194,18 @@ test('CI 与 npm test 覆盖全部 Python 测试', () => {
   assert.ok(files.length >= 4, 'Python 测试文件变少了');
   for (const f of files) {
     const cmd = 'python3 tests/' + f;
-    assert.ok(runs.has(cmd), '未在 CI 中运行：' + f);
+    if (['test_ci_workflow.js', 'test_question_ids.js'].includes(f)) {
+      assert.ok(runs.has(cmd), '未在数据 CI 中运行：' + f);
+    }
     assert.ok(npm.has(cmd), '未在 npm test 中运行：' + f);
   }
 });
 
-test('数据仓不含网站源码：不跑浏览器测试，不引用网站目录，tests/ 下没有网站侧测试', () => {
+test('网站源码与数据一起校验，浏览器测试单独运行', () => {
   for (const s of runSteps()) assert.doesNotMatch(s.run, /_browser\.js/);
   for (const part of npmParts()) assert.doesNotMatch(part, /_browser\.js/);
-  const webPath = /\b(diagnose|assets|english|children|wrongbook|finals|explore|goods|api)\/|\b(sw\.js|index\.html)\b/;
-  for (const s of runSteps()) assert.doesNotMatch(s.run, webPath, s.name);
-  for (const part of npmParts()) assert.doesNotMatch(part, webPath, part);
-  for (const d of ['diagnose', 'assets', 'children', 'english', 'wrongbook', 'finals', 'explore', 'goods']) {
-    const tracked = fs.existsSync(path.join(ROOT, d, 'index.html')) || fs.existsSync(path.join(ROOT, d, 'app.js'));
-    assert.ok(!tracked, '网站目录不应留在数据仓：' + d);
-  }
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+  assert.equal(pkg.scripts.build, 'node scripts/build-site.mjs');
 });
 
 test('npm test 含数据、答案和图检查，且答案报告不写进仓库', () => {

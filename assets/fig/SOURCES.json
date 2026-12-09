@@ -1,0 +1,370 @@
+{
+  "/assets/fig/cnb_h093_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h093_q3.webp",
+    "sha256": "429fd44e7de20a2752b9c2bbf628bfd6645ad6ccadb267749091a54cea045e86"
+  },
+  "/assets/fig/cnb_h098_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h098_q1.webp",
+    "sha256": "5262e20579bfcdd7221cb29875d70be82666089d39f89a74efc449d377940dda"
+  },
+  "/assets/fig/cnb_h098_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h098_q2.webp",
+    "sha256": "8c7e7741de32a5e8b20bc8c1acfe1a0475d947391e125707075e14e5a10ba145"
+  },
+  "/assets/fig/cnb_h100_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h100_q1.webp",
+    "sha256": "956514668eafd74c70da23cb8acb0822469dad45eeba3a327cfa80ffd40d16c0"
+  },
+  "/assets/fig/cnb_h100_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h100_q3.webp",
+    "sha256": "bde93d5855c8dbda539f187eb7b40e23eeff784ab46e59f572ad3d4004ed215c"
+  },
+  "/assets/fig/cnb_h107_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h107_q4.webp",
+    "sha256": "3c1accd6713ec23b12e736e221870add0cfe4ba3ae6febdad6dcb68d9703fd64"
+  },
+  "/assets/fig/cnb_h108_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h108_q4.webp",
+    "sha256": "3ffac46d971d46b6085b31218e794cdd24bbbd9e3525e75aefd169a0d3bdc0ff"
+  },
+  "/assets/fig/cnb_h112_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_h112_q4.webp",
+    "sha256": "b097500976dbfc731724b4ae465dcd8f6190d9d69ebf71c2f5c89a522e46180c"
+  },
+  "/assets/fig/cnb_j011_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_j011_q2.webp",
+    "sha256": "ab479f9f893a6c2f7bb01f227d50c9950c09c47ed89329eca81ef215c4b144bc"
+  },
+  "/assets/fig/cnb_j014_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnb_j014_q4.webp",
+    "sha256": "ace7c9c86d08393c5b6b7f7ee1e6b209309958008ecf681b5f8959d1fdcfc54c"
+  },
+  "/assets/fig/cnc_j139_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_j139_q2.webp",
+    "sha256": "5f2f5cea6f24c5f1a4e7a73ae61eafc04e24ab3cb4ecef81f87f5c2128134f47"
+  },
+  "/assets/fig/cnc_p012_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p012_q3.webp",
+    "sha256": "949fbdc889ccb21cae953a7d0d5efcf2b6f815bc9f501b25a25071514abf365c"
+  },
+  "/assets/fig/cnc_p024_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p024_q1.webp",
+    "sha256": "cecfda0d4b2dc47a3e3d8ff260ae0b815260bf377ba8e73ad9c4742f17a17d32"
+  },
+  "/assets/fig/cnc_p057_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p057_q1.webp",
+    "sha256": "9ee44d8fcc5a19dca781c68f9e31d99e97688c160379713dbddb35050242f8f0"
+  },
+  "/assets/fig/cnc_p067_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p067_q3.webp",
+    "sha256": "04c51745369f5c12de21afa7c5a014aa77530512bc6f53f2d08a75cac292306a"
+  },
+  "/assets/fig/cnc_p074_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p074_q3.webp",
+    "sha256": "d01e5ca7416d44cad19517bee2e91b06dfb41a8c73a05b75da550ae0aa342636"
+  },
+  "/assets/fig/cnc_p076_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p076_q3.webp",
+    "sha256": "d871b33e2d4bcd7005c5f381da6d04fb7894d21180cb5c7be75f97e51619777d"
+  },
+  "/assets/fig/cnc_p099_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p099_q4.webp",
+    "sha256": "bdd8bc6b2898ab26fee9941c6f862a093d3415030069444d1337a756b2920e64"
+  },
+  "/assets/fig/cnc_p100_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p100_q3.webp",
+    "sha256": "57a0a7798cca539669efb8b0cdcf3f10763e806b719438e4553a0d3cbd5d0fee"
+  },
+  "/assets/fig/cnc_p101_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p101_q2.webp",
+    "sha256": "fd8427c1872d03150f3863db75673f2005ab724f0ad9963e878e99bf31d7bd4b"
+  },
+  "/assets/fig/cnc_p102_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p102_q3.webp",
+    "sha256": "b93350f50554b470b88d073aa97f58f631c54b924f63d02c9c2d6e584ab74acf"
+  },
+  "/assets/fig/cnc_p118_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p118_q3.webp",
+    "sha256": "9242f6f42f22fc04070b859937d9de14195bbee554413c1652a3c1dc8d6f8dc4"
+  },
+  "/assets/fig/cnc_p125_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p125_q1.webp",
+    "sha256": "72171ea6808c7de90472d68e8bac56deeef348d7c6ef77565a7a33da90e853d1"
+  },
+  "/assets/fig/cnc_p134_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p134_q3.webp",
+    "sha256": "1579b634e67800bad9211ab1b6cce9171d0dce927e4949f708b7144b93960750"
+  },
+  "/assets/fig/cnc_p149_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p149_q2.webp",
+    "sha256": "9cc6db9ec1234adb7891d2231d8bb525821d70f63612ca14d33faefe2568c6c5"
+  },
+  "/assets/fig/cnc_p152_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p152_q1.webp",
+    "sha256": "d53d5775f38e24c2614df1ebe892b52fa9b41ad07e9955686a6daf9cff9166af"
+  },
+  "/assets/fig/cnc_p180_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p180_q1.webp",
+    "sha256": "556cd1c76373f2d3aad8be651aa0c9da0d50c36ef10a3cac4880fb9e290bcd83"
+  },
+  "/assets/fig/cnc_p180_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p180_q2.webp",
+    "sha256": "cd2fa98eff196e8c33f59be4e7257fac8ed74f5bd511b3d876b84570881eee0a"
+  },
+  "/assets/fig/cnc_p242_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p242_q2.webp",
+    "sha256": "94ffb6dcc4fc9198e863ba17eee509ee8043a45e920865be9345d47c7f5740fd"
+  },
+  "/assets/fig/cnc_p300_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p300_q3.webp",
+    "sha256": "5dbf51cd677ea651398cd8276f8fcc2753f24e1708cf6ae8a598a4734d7508f3"
+  },
+  "/assets/fig/cnc_p325_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p325_q2.webp",
+    "sha256": "4cab5dc3beb8cd2cefc765f72b13a0eb1c04ad894b3b84b525637552e3c73ca7"
+  },
+  "/assets/fig/cnc_p335_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p335_q3.webp",
+    "sha256": "5842dad53bd8e4106f9c5974d9301de9624f0a79fb08d450681e1f41e117bde7"
+  },
+  "/assets/fig/cnc_p448_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnc_p448_q3.webp",
+    "sha256": "825d7632a27499c4a9c3c1a16ed3a973d660c486756d5e5d1204f97d1ec377d5"
+  },
+  "/assets/fig/cnd_p012_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnd_p012_q2.webp",
+    "sha256": "11305f227ce42d22b258d2e09e639e88fa373729e87b309105fac6536d5f1126"
+  },
+  "/assets/fig/cnd_p028_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnd_p028_q1.webp",
+    "sha256": "d7f0c9c1b5d828d53b1ccc6c862684867c9758b9729e12396ff91146d3d34890"
+  },
+  "/assets/fig/cnd_p053_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnd_p053_q2.webp",
+    "sha256": "efdb16f2a26079fc63f736a00e3906c6af684dc029d66e94f70c4cf8770ffe17"
+  },
+  "/assets/fig/cnd_p054_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnd_p054_q3.webp",
+    "sha256": "78c13997346bb8b2581382ca42650cf3f0e3145b06a8f862851336981567d1af"
+  },
+  "/assets/fig/cne_h017_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_h017_q1.webp",
+    "sha256": "987cc71f386df9ef91d4931b69bf62a65a615431ec872a1bdac0ec8750e2ee24"
+  },
+  "/assets/fig/cne_h052_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_h052_q1.webp",
+    "sha256": "7ca63918d4bcca830e855269aabf422c6fd167018ad95e1f29efd321c20db522"
+  },
+  "/assets/fig/cne_h231_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_h231_q4.webp",
+    "sha256": "25ad65941e4b44fd249642bc8bddb83724c93802778961ecf7fbf8928826b5b6"
+  },
+  "/assets/fig/cne_p012_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p012_q3.webp",
+    "sha256": "ac1f488f7bd57c4fb25a5b716b710a5fd4ef6991051955ca3874c428e451faaa"
+  },
+  "/assets/fig/cne_p017_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p017_q3.webp",
+    "sha256": "62ebd255c3c7da213acbe11ca872493f7b9c0ba2c6f31c12622480a1a7cb07d8"
+  },
+  "/assets/fig/cne_p018_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p018_q2.webp",
+    "sha256": "70e4edb7b7cb8f4151440be52f0d5e0fd9962fa6ad288d505ead2bd32cde5b56"
+  },
+  "/assets/fig/cne_p042_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p042_q4.webp",
+    "sha256": "ba37afa5082706d56de96985d48ca747833dc712177db3c709cccbd8fdb7a5dc"
+  },
+  "/assets/fig/cne_p125_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p125_q3.webp",
+    "sha256": "8e6962bc44a1ddb6b1c6e93a696f65e13fe44b4d5d268b3768e88f03aa07cc8a"
+  },
+  "/assets/fig/cne_p128_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p128_q3.webp",
+    "sha256": "4f6f471d0f3f93be6625273a113f88c57c876cd375091cb4e237d792138845e2"
+  },
+  "/assets/fig/cne_p232_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cne_p232_q3.webp",
+    "sha256": "a2a7530aa74070e8f95aa8e6fedf704c18c00ca4481530e34f34519c8f281ba2"
+  },
+  "/assets/fig/cng_h014_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cng_h014_q3.webp",
+    "sha256": "c032ff88e193453e43d4a35b5714856d7a988fdbb8113490de7edd12329fcd66"
+  },
+  "/assets/fig/cng_h044_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cng_h044_q2.webp",
+    "sha256": "67da425b0d058ce6ac1acaf7db60875f31bcf1fa14e49224303f5f6e91992d4c"
+  },
+  "/assets/fig/cng_h050_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cng_h050_q4.webp",
+    "sha256": "6af37c32117c370535abeb99bdc0d48ffd7b30cfaccb3cd700d9cb9c31a29ad1"
+  },
+  "/assets/fig/cng_h051_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cng_h051_q3.webp",
+    "sha256": "fd13f7b4734393afa19bc73abb72a88f478e9198db82c0b6aa5e97e9e51cb7eb"
+  },
+  "/assets/fig/cng_j056_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cng_j056_q4.webp",
+    "sha256": "628c1797bdd139232e2e56676555d58d0e540956168777b23787c5435e52b2d3"
+  },
+  "/assets/fig/cnh_h044_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnh_h044_q4.webp",
+    "sha256": "daf4ce0aa5e4e7ffda12a949f73dfbf5a3a6bbb4e4f0b8a22ab2dd22312d1470"
+  },
+  "/assets/fig/cnh_h048_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnh_h048_q2.webp",
+    "sha256": "1e71973a584e247de260679a5e98284e829bde5954a8857b72f5f0feef97c725"
+  },
+  "/assets/fig/cnh_h077_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnh_h077_q2.webp",
+    "sha256": "7bdaf506bf725eb86c8c036f50f4d892369934a436012018a0428ed958e44016"
+  },
+  "/assets/fig/cnh_j061_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnh_j061_q3.webp",
+    "sha256": "68e4ac049e09e88ff517a46836f3133548cc1343062b25d26d482e2370be73f0"
+  },
+  "/assets/fig/cnh_j101_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnh_j101_q2.webp",
+    "sha256": "0a11b6c20d8da94e78cf2fbd302a90c2783c7bc1d248adf0c6716e593235474b"
+  },
+  "/assets/fig/cnm_279_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_279_q1.webp",
+    "sha256": "7762aef98b58dc1c52fa9aca40331b614c1eb52de03058682f144ba3d20cf4ef"
+  },
+  "/assets/fig/cnm_291_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_291_q1.webp",
+    "sha256": "bcb81c0abaf813c464059ea8d864299f6f3db4126b061611844d677120211ffa"
+  },
+  "/assets/fig/cnm_291_q5.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_291_q5.webp",
+    "sha256": "c5f502989bf0e98c4078ced13906db77d8cd76d0e9058cde35d0f1b5c976d5ba"
+  },
+  "/assets/fig/cnm_p218_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_p218_q1.webp",
+    "sha256": "0e82db73f67bafd8b6025ef9e0a30d55db982591bf368feeeb1ab5aaf2c47d65"
+  },
+  "/assets/fig/cnm_p218_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_p218_q2.webp",
+    "sha256": "6da61bd01d83d1bd1c640ad93662aec74cad62dcd4545c207b8c81d5e414c1d3"
+  },
+  "/assets/fig/cnm_p253_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_p253_q1.webp",
+    "sha256": "c405f75aa3cb3536d5fb7759184691ec183c6ecee97ef0b67d773dd1371e289a"
+  },
+  "/assets/fig/cnm_p254_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_p254_q3.webp",
+    "sha256": "ee2478d03efb22626d4002b62bdba90dd0d33a5fb97c7a2fc6ab7b610ff433b1"
+  },
+  "/assets/fig/cnm_p272_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnm_p272_q2.webp",
+    "sha256": "71effa8bc288023fade98aa980c3f1cb0817ce18f6decc39657b146e3467d0fb"
+  },
+  "/assets/fig/cnp_h057_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnp_h057_q2.webp",
+    "sha256": "b9c0075e1f72b54ea250e1eba31f3a234935cca8e5198f73029f5f1412210eff"
+  },
+  "/assets/fig/cnp_h092_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cnp_h092_q4.webp",
+    "sha256": "bb2be3e0665fc5c747936ef758a27efb9c4d9e9011c8713ba741e4049200e7e6"
+  },
+  "/assets/fig/cns_p002_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p002_q1.webp",
+    "sha256": "36465397802a236e00422ce1e4c87649942e8de4b38092b779bf0e3db598dc9f"
+  },
+  "/assets/fig/cns_p002_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p002_q2.webp",
+    "sha256": "e2aeb7b6b645db9f489b8db09df8983ddfc58d180aa077809e4bf43c02c39455"
+  },
+  "/assets/fig/cns_p002_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p002_q3.webp",
+    "sha256": "971d4e72d425f5759f61fa80c1bf4949709ea168240d996955edc8ccf66c71be"
+  },
+  "/assets/fig/cns_p003_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p003_q2.webp",
+    "sha256": "fed8ab9f38528633f880a27c597a1eaa576a553937226b2a97262700df50152b"
+  },
+  "/assets/fig/cns_p024_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p024_q1.webp",
+    "sha256": "de1f4be29927587e09d68601461ffa1bf3856f6bd59e42bffb9c06a77c2c7e0f"
+  },
+  "/assets/fig/cns_p024_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p024_q3.webp",
+    "sha256": "fcd158f44796635d9edb60f215c482ce9298fb7279d87ea877ee52d1fe3968a1"
+  },
+  "/assets/fig/cns_p028_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p028_q4.webp",
+    "sha256": "a0230d9995a9ca9245b613db2926efb728feeb9c17537ea4f1819c0424129d06"
+  },
+  "/assets/fig/cns_p031_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p031_q1.webp",
+    "sha256": "3538b4e7b8b88b87aad5d28340bcacb7fac8f797b4e447e1e6bf116f909542d5"
+  },
+  "/assets/fig/cns_p038_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p038_q3.webp",
+    "sha256": "078c652682abf51ef7f39cf7ef26646502f12bc226a2d6d1ca494870e5ac07b6"
+  },
+  "/assets/fig/cns_p087_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p087_q1.webp",
+    "sha256": "bbfc198502710365dee2b4e0cf4f6cc3bc2d271254d4ba8d9c86d30dbcb703f9"
+  },
+  "/assets/fig/cns_p087_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p087_q2.webp",
+    "sha256": "8797216efea8dffd39c24b7d3e87454faec34b7b5d7fe380f94177f196f0afa9"
+  },
+  "/assets/fig/cns_p087_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p087_q4.webp",
+    "sha256": "e37a7c23ec2c696eebfe16aa1c9cc1039172185a945f2d871567b9767dc0b4ec"
+  },
+  "/assets/fig/cns_p088_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p088_q2.webp",
+    "sha256": "357bc24ea2c1c13b20b7be48ed0770b8bfbf061be1f2a32809b9725bd1883578"
+  },
+  "/assets/fig/cns_p123_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p123_q4.webp",
+    "sha256": "7e8a40743852dd08bc7fb5ba3e380c4512c4d4d5b84b1ba0b4b13d8cab985de2"
+  },
+  "/assets/fig/cns_p124_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p124_q3.webp",
+    "sha256": "3e6c41bd252410a6be1782bd4e6129908edbe645cfa2de4041d82e16b9036c72"
+  },
+  "/assets/fig/cns_p125_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p125_q2.webp",
+    "sha256": "3762fce0459fdcb4475a46ad1f561d28d42afad380eca2d07f851a4f749be916"
+  },
+  "/assets/fig/cns_p208_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p208_q1.webp",
+    "sha256": "73dc83207b6a11c84e5d30d0b70175e52f8da1a6830581c646980606bc0d85b1"
+  },
+  "/assets/fig/cns_p208_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p208_q4.webp",
+    "sha256": "1b4d0af6a01e36b04f898db5bce0ac3d06c84814e5dccc2bb4a4588d8d173470"
+  },
+  "/assets/fig/cns_p211_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p211_q1.webp",
+    "sha256": "8cf1d30f366e1bafce41afe40d2dfc9c0c03f746cc35a360f5b742eb0f860180"
+  },
+  "/assets/fig/cns_p211_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p211_q2.webp",
+    "sha256": "12e1551c2a2a0066d43aaa708da261e2ebb8e8280b0477e470a1b42bb158da4d"
+  },
+  "/assets/fig/cns_p211_q3.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p211_q3.webp",
+    "sha256": "03ed4655fb7316ec86853bd5d35b06c957e61b2273897457fde85ac8620d8a03"
+  },
+  "/assets/fig/cns_p212_q2.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p212_q2.webp",
+    "sha256": "a2e70d138592e546ade2d5713b56ad1e27860ae5a6488672c6648fc4c54d6949"
+  },
+  "/assets/fig/cns_p212_q4.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p212_q4.webp",
+    "sha256": "11f332cb9dea11e55153275f0e0f5e831745517b493971363d1d1c090487ab90"
+  },
+  "/assets/fig/cns_p252_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p252_q1.webp",
+    "sha256": "faa482da04dd6cd4d1ad4c44ebf22aa804d053ddfe709b14280be98383787917"
+  },
+  "/assets/fig/cns_p254_q1.webp": {
+    "url": "https://cn-math-taxonomy.pages.dev/assets/fig/cns_p254_q1.webp",
+    "sha256": "48b3660012cb369cfd733a95bbf4f3d249d72cfa3eaae4e76bec697876053bd0"
+  }
+}

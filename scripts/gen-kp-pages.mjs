@@ -105,7 +105,7 @@ function pageShell({ title, description, canonical, ogType, subject, body }) {
 <meta property="og:image" content="${OG_IMAGE}">
 <link rel="icon" type="image/png" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="manifest" crossorigin="use-credentials" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0f6e62">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/kp.css">

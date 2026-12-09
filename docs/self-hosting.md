@@ -21,7 +21,7 @@ docker compose up -d --build
 SITE_URL=https://math.example.com PORT=8080 docker compose up -d --build
 ```
 
-`SITE_URL` 是构建参数，用于分享元数据、知识点静态页、sitemap；改域名后需要重新构建。需要局域网直接访问时显式设置 `BIND_ADDRESS=0.0.0.0`。PWA 安装和离线功能需要 HTTPS 或 localhost。当前支持部署到域名根路径，不支持 `/cn-math-taxonomy/` 这类子目录。
+`SITE_URL` 是构建参数，用于分享元数据、知识点静态页、sitemap；改域名后需要重新构建。需要局域网直接访问时显式设置 `BIND_ADDRESS=0.0.0.0`。PWA 安装和离线功能需要 HTTPS 或 localhost。页面的安装清单使用 `crossorigin="use-credentials"`，兼容 NPM 等反代的 Basic Auth 保护。当前支持部署到域名根路径，不支持 `/cn-math-taxonomy/` 这类子目录。
 
 停止：`docker compose down`。浏览器中的学习记录不会因此删除；清理浏览器站点数据会删除本机记录，请先导出备份。
 

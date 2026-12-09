@@ -1,5 +1,7 @@
 # 中小学·高中知识图谱（数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学 + 道德与法治 + 思想政治）
 
+> **本 fork 支持自部署**：恢复了上游迁出前的公开网站（`601356aa`），保留当前上游全部数据，并兼容新版题库配图与英语旧版课时。支持 Docker 或生成静态文件，见 [自部署指南](docs/self-hosting.md)。默认本机保存学习记录，登录和访问统计关闭；原作者署名与许可证保留。
+
 11 个学科的知识图谱：4,234 个知识点、6,671 条先修关系、17,104 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
 
 ## 数据快速开始
@@ -549,7 +551,7 @@ python3 scripts/validate.py
 
 ## 线上站点
 
-线上站点 [math.pansgo.com](https://math.pansgo.com/) 由私有仓的网站源码构建，页面源码不在本仓。站点的功能与 URL 约定、后续建议与部署说明已移入 [docs/site-features.md](docs/site-features.md)。
+原作者的线上站点 [math.pansgo.com](https://math.pansgo.com/) 由其私有仓维护。本 fork 恢复的是迁出前的公开版本，不包含后续私有网站的功能更新。自部署参见 [docs/self-hosting.md](docs/self-hosting.md)；原站历史功能说明保存在 [docs/site-features.md](docs/site-features.md)。
 
 ## 许可证 / License
 

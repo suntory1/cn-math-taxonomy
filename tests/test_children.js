@@ -540,4 +540,26 @@ test('数学册次：本机键默认 renjiao 的新孩子不带 editions，旧�
   assert.ok(!('editions' in kid.child));
 });
 
+test('冀教版：新增和改名保留版本，导出导入后可与沪教档案独立切换', () => {
+  const { api } = load();
+  assert.equal(api.editionOf({ textbook: '冀教版' }, 'math'), 'jijiao');
+  const a = api.add({ name: '冀教测试', grade: '六年级', textbook: '冀教版', editions: { math: 'jijiao' } });
+  assert.ok(a.ok);
+  assert.equal(api.currentEdition('math'), 'jijiao');
+  assert.ok(api.update(a.child.id, { name: '冀教改名', grade: '六年级', textbook: '冀教版' }).ok);
+  assert.equal(api.currentEdition('math'), 'jijiao');
+  const b = api.add({ name: '沪教测试', grade: '五年级', textbook: '沪教版', editions: { math: 'hujiao' } });
+  const backup = exported(api);
+  const restored = load().api;
+  restored.importBackup(backup, restored.previewImport(backup).token);
+  restored.setCurrent(b.child.id);
+  assert.equal(restored.currentEdition('math'), 'hujiao');
+  restored.setCurrent(a.child.id);
+  assert.equal(restored.currentEdition('math'), 'jijiao');
+  assert.equal(restored.current().textbook, '冀教版');
+  restored.setCurrent(null);
+  assert.ok(restored.setEdition('math', 'jijiao'));
+  assert.equal(restored.guestEdition('math'), 'jijiao');
+});
+
 console.log('\n' + passed + ' passed, 0 failed');

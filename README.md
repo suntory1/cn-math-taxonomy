@@ -4,6 +4,8 @@
 
 11 个学科的知识图谱：4,234 个知识点、6,671 条先修关系、17,104 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
 
+冀教版小学数学已接入本 fork 的教材选择，包含一至六年级目录级对应草稿，详见 [来源、版本与覆盖范围](docs/jijiao-primary-math.md)。
+
 ## 数据快速开始
 
 当前数据版本：**v2026.11.27**（2026-11-27）——[下载数据包（zip，约 5.4 MB）](https://github.com/xiaoyang111222/cn-math-taxonomy/releases/download/v2026.11.27/cn-math-taxonomy-data-v2026.11.27.zip) · [全部版本](https://github.com/xiaoyang111222/cn-math-taxonomy/releases)。版本号即打包日期，包内附《数据说明.md》；`main` 分支是最新数据，可能比最新 Release 略新。

@@ -12,7 +12,8 @@
 
   var RENJIAO = 'renjiao';
   var HUJIAO = 'hujiao';
-  var VERSIONS = [RENJIAO, HUJIAO];
+  var JIJIAO = 'jijiao';
+  var VERSIONS = [RENJIAO, HUJIAO, JIJIAO];
   var UNCOVERED = '该版本暂未覆盖';
   var DRAFT_NOTE = '册次依据为草稿';
   var PREP_NOTE = '沪教版的六年级是初中预备年级，小学册次未收录，这里没有六年级的册次。';
@@ -20,6 +21,9 @@
   var BEYOND_PRIMARY_NOTE = '沪教版初中、高中的册次暂未收录（一期只有小学），该版本暂未覆盖。';
   var NUM = ['', '一', '二', '三', '四', '五', '六'];
   var FAR = 1e12;
+
+  function versionName(version) { return ({ renjiao: '人教版', hujiao: '沪教版', jijiao: '冀教版' })[version] || version; }
+  function beyondPrimaryNote(P) { return P && P.version === JIJIAO ? '冀教版目前只收录小学数学，初中、高中册次暂未覆盖。' : BEYOND_PRIMARY_NOTE; }
 
   function engine() {
     if (root && root.DiagEngine) return root.DiagEngine;
@@ -113,7 +117,7 @@
       .map(function (x) { return x.id; });
   }
 
-  /** 章节文案：没传落点表（人教版）原样返回 topic.chapter；沪教版有落点写单元名（有节名再接节名），没有写「该版本暂未覆盖」。 */
+  /** 章节文案：没传落点表（人教版）原样返回 topic.chapter；其他版本有落点写单元名（有节名再接节名），没有写「该版本暂未覆盖」。 */
   function chapterText(P, topic) {
     if (!P) return (topic && topic.chapter) || '';
     var p = placementOf(P, topic && topic.id);
@@ -152,7 +156,7 @@
   }
 
   /**
-   * 沪教版整年级 / 整册的目标池。scope 写法同引擎：'三年级' | '三上' | '三下'。只认小学一至六年级，其它写法返回 null。
+   * 教材映射整年级 / 整册的目标池。scope 写法同引擎：'三年级' | '三上' | '三下'。只认小学一至六年级，其它写法返回 null。
    * 返回 { ids, volumes, label, empty, reason }：ids 按落点顺序，只含映射里有的、graph 里存在且非 external 的点。
    * 六年级一律空，reason 说明预备年级；这里不会去取人教六年级的点。
    */
@@ -167,17 +171,17 @@
     var grade = NUM.indexOf(m[1]);
     var volumes = g ? [m[1] + '上', m[1] + '下'] : [key];
     var label = g ? m[1] + '年级' : m[1] + '年级' + (m[2] === '上' ? '上册' : '下册');
-    if (grade >= 6) return { ids: [], volumes: volumes, label: label, empty: true, reason: PREP_NOTE };
+    if (grade >= 6 && P.version === HUJIAO) return { ids: [], volumes: volumes, label: label, empty: true, reason: PREP_NOTE };
     var hit = Object.keys(P.byId).filter(function (id) {
       var t = graph.byId[id];
       return t && !t.external && volumes.indexOf(P.byId[id].volume) >= 0;
     });
     var ids = sortIds(P, hit);
-    return { ids: ids, volumes: volumes, label: label, empty: !ids.length, reason: ids.length ? '' : EMPTY_VOLUME_NOTE };
+    return { ids: ids, volumes: volumes, label: label, empty: !ids.length, reason: ids.length ? '' : (P.version === JIJIAO ? '冀教版这一册暂未覆盖知识点。' : EMPTY_VOLUME_NOTE) };
   }
 
   /**
-   * 把 ids 按沪教册与单元分组：{ volumes: [{ volume, grade, term, title, units: [{ unit, ids }] }], uncovered: [id...] }。
+   * 把 ids 按映射册与单元分组：{ volumes: [{ volume, grade, term, title, units: [{ unit, ids }] }], uncovered: [id...] }。
    * 册按年级、学期升序；单元按文件里首次出现的先后；没有落点的点放 uncovered，不进任何册。
    */
   function groupByUnit(P, ids) {
@@ -207,7 +211,10 @@
   return {
     RENJIAO: RENJIAO,
     HUJIAO: HUJIAO,
+    JIJIAO: JIJIAO,
     VERSIONS: VERSIONS,
+    versionName: versionName,
+    beyondPrimaryNote: beyondPrimaryNote,
     UNCOVERED: UNCOVERED,
     DRAFT_NOTE: DRAFT_NOTE,
     PREP_NOTE: PREP_NOTE,
